@@ -1,0 +1,1 @@
+export const formInfo = [{name : "Personal Information",},{name : "categories",},{name : "Setting",}]
